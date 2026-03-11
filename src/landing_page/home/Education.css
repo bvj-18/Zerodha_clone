@@ -1,0 +1,53 @@
+.education-section {
+    background-color: #fff;
+}
+
+.education-image {
+    width: 100%;
+    max-width: 36rem;
+    height: auto;
+    display: block;
+}
+
+.education-title {
+    margin-bottom: 1rem;
+    font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+    font-weight: 600;
+    line-height: 1.2;
+    color: #1f2933;
+}
+
+.education-copy {
+    margin-bottom: 0.6rem;
+    font-size: clamp(0.95rem, 1.15vw, 1.05rem);
+    line-height: 1.7;
+    color: #324152;
+    max-width: 38rem;
+}
+
+.education-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #387ed1;
+    text-decoration: none;
+}
+
+.education-link i {
+    font-size: 0.9rem;
+    transition: transform 0.2s ease;
+}
+
+.education-link:hover i {
+    transform: translateX(3px);
+}
+
+@media (max-width: 991.98px) {
+    .education-image {
+        max-width: 28rem;
+        margin: 0 auto;
+    }
+}
